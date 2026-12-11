@@ -3,7 +3,7 @@
  * IBQUOTA 3
  * GG - Gerenciador Grafico do IBQUOTA
  * 
- * 30/10/2018 - Valcir C.
+ * 30/10/2018 - Mike C.
  *
  * Modelo/template para seguir
  */ 

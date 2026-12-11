@@ -24,9 +24,9 @@ Instalação
 
 2 - Download IBQUOTA 3 (versão em Desenvolvimento)
 
-    $ wget https://github.com/valcir/ibquota/archive/master.zip
+    $ wget https://github.com/Mike/ibquota/archive/master.zip
     ou
-    $ git clone https://github.com/valcir/ibquota.git
+    $ git clone https://github.com/Mike/ibquota.git
 
 3 - Configurando o cups.
 

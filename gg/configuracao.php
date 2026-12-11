@@ -3,7 +3,7 @@
  * IBQUOTA 3
  * GG - Gerenciador Grafico do IBQUOTA
  * 
- * 02/11/2018 - Valcir C.
+ * 02/11/2018 - Mike C.
  *
  * Atualiza tabela de configuracao Geral
  * É necessário estar logado como usuário com permissao ADM = 0

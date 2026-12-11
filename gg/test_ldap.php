@@ -3,7 +3,7 @@
  * IBQUOTA 3
  * GG - Gerenciador Grafico do IBQUOTA
  * 
- * 29/11/2018 - Valcir C.
+ * 29/11/2018 - Mike C.
  *
  * Testa configuracao e conexao com servico de Diretorio via LDAP
  */  

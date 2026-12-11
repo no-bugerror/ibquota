@@ -3,7 +3,7 @@
  * IBQUOTA 3
  * GG - Gerenciador Grafico do IBQUOTA
  * 
- * 24/11/2018 - Valcir C.
+ * 24/11/2018 - Mike C.
  *
  * Quota Adicional para Usuario
  */  
